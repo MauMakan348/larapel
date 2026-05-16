@@ -61,3 +61,13 @@ The Laravel framework is open-sourced software licensed under the [MIT license](
 git remote add origin https://github.com/MauMakan348/larapel.git
 git branch -M main
 git push -u origin main
+
+git add .
+git commit -m "k"
+git push origin main
+git push origin namaBranch
+
+git branch
+git branch namaBranch #bikin branch baru
+git checkout namaBranch  #pindah branch
+git commit -am "k"  #biar langsung ke push

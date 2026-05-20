@@ -70,4 +70,5 @@ git push origin namaBranch
 git branch
 git branch namaBranch #bikin branch baru
 git checkout namaBranch  #pindah branch
-git commit -am "k"  #biar langsung ke push
+git commit -am "k"  
+git push origin namaBranch
